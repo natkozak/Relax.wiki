@@ -1,5 +1,3 @@
-# Schema
-
 This project uses **postgresql** on the back-end.
 
 ## Basic features:
