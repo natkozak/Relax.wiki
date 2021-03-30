@@ -75,3 +75,16 @@ This project uses **postgresql** on the back-end.
 * `message_id` references `messages`
 * index on `parent_reply_id`
 * `parent_reply_id` references `replies`
+
+### `workspaces`
+| column name   | data type | details                         |
+|---------------|-----------|---------------------------------|
+| `id`          | integer   | not null, primary key           |
+| `name`        | string    | not null                        |
+| `owner_id`    | integer   | foreign key (not null, indexed) |
+| `created_at`  | datetime  | not null                        |
+| `updated_at`  | datetime  | not null                        |
+
+* index on `owner_id`
+* `owner_id` references `users`
+* would require messages to have a new foreign key, `workspaces_id`
