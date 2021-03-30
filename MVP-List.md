@@ -6,11 +6,11 @@ Relax, a Slack clone, is a communication app. In addition to basic features like
 * Users can sign up, sign in and log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
-* * Viewing channels or direct messages
-* * Sending messages
-* * Sending replies
-* * Searching channels, members, or direct messages
-* * Bonus: making workspaces
+  * Viewing channels or direct messages
+  * Sending messages
+  * Sending replies
+  * Searching channels, members, or direct messages
+  * Bonus: making workspaces
 
 ## 3. Channels and Messages (04/10/2021, 4 days)
 * Logged in users can create channels
