@@ -1,4 +1,4 @@
-Relax, a Slack clone, is a communication app by Nat Kozak. Like Slack, it offers many IRC-style features, including real time messages, persistent channels, private messages, and private group messages.
+Relax, a Slack clone, is a communication app. Like Slack, it offers many IRC-style features, including real time messages, persistent channels, private messages, and private group messages.
 
 ## 1. Hosting on Heroku (04/05/2021)
 
