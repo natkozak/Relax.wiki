@@ -27,4 +27,4 @@ Relax, a Slack clone, is a communication app by Nat Kozak. Like Slack, it offers
 * Users can make new workspaces
 * Users can add channels in their new workspace
 
-8. Production README (04/17/2021, 0.5 days)
+## 8. Production README (04/17/2021, 0.5 days)
