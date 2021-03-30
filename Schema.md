@@ -87,4 +87,4 @@ This project uses **postgresql** on the back-end.
 
 * index on `owner_id`
 * `owner_id` references `users`
-* would require messages to have a new foreign key, `workspaces_id`
+* would require `messages` to have a new foreign key, `workspaces_id`
