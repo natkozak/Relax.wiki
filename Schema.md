@@ -46,11 +46,17 @@ This project uses **postgresql** on the back-end.
 * `channel_id` references `channels`
 
 ### `channel_members`
-| column name | data type | details                         |
-|-------------|-----------|---------------------------------|
-| id          | integer   | not null, primary key           |
-| user_id     | integer   | foreign key (not null, indexed) |
-| channel_id  | integer   | foreign key (not null, indexed) |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| member_id   | integer   | foreign key (not null, indexed)|
+| channel_id  | integer   | foreign key (not null, indexed)|
+
+* supports the many-to-many relationship between `users` and `channels`
+* index on `member_id`
+* `member_id` references `users`
+* index on `channel_id`
+* `channel_id` references `channels`
 
 ## Bonus features:
 
