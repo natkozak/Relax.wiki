@@ -14,17 +14,17 @@ Relax, a Slack clone, is a communication app. Like Slack, it offers many IRC-sty
 * Logged in users can edit their messages (and not others')
 * Channels and messages are styled correctly
 
-## 5. Replies (04/14/2021, 2 days)
+## 5. Replies (04/12/2021, 2 days)
 * Logged in users can post replies to messages
 * Replies are displayed in a separate component
 * Replies link together
 * Logged in users can make new workspaces
 
-## 6. Search Users (04/16/2021, 1 day)
+## 6. Search Users (04/13/2021, 1 day)
 * Users can search for channels, other members, or private messages
 
-## 7. Bonus: Workspaces
+## 7. Bonus: Workspaces (04/15/2021, 2 days)
 * Users can make new workspaces
 * Users can add channels in their new workspace
 
-## 8. Production README (04/17/2021, 0.5 days)
+## 8. Production README (04/15/2021, 0.5 days)
