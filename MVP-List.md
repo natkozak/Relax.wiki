@@ -1,4 +1,4 @@
-Relax, a Slack clone, is a communication app. In addition to basic features like user authentication, Relax allows users to send real time messages in persistent channels, create new channels, send private messages to other users, and send private group messages to a group of other users.
+Relax, a Slack clone, is a communication app. In addition to basic features like user authentication, Relax allows users to send real time messages in persistent channels, create new channels, send private messages to other users, and send private group messages to a group of other users. Like Slack, it also supports message replies, which are displayed in a separate "thread" apart from the main display.
 
 ## 1. Hosting on Heroku (04/05/2021)
 
