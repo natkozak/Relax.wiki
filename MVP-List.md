@@ -29,7 +29,6 @@ Relax, a Slack clone, is a communication app. In addition to basic features like
 * Logged in users can post replies to messages
 * Replies are displayed in a separate component
 * Replies link together
-* Logged in users can make new workspaces
 
 ## 6. Search Users (04/15/2021, 1 day)
 * Users can search for channels, other members, or private messages
