@@ -1,4 +1,7 @@
-Welcome to the Relax wiki! Check out the [**live demo**](https://github.com/natkozak/Relax/wiki/Home/).
+Welcome to the Relax wiki! 
+
+Check out the [**live demo**](https://github.com/natkozak/Relax/wiki/Home/).
+
 ## Design Documents
 * [MVP List](https://github.com/natkozak/Relax/wiki/MVP-List)
 * [Schema](https://github.com/natkozak/Relax/wiki/Schema)
