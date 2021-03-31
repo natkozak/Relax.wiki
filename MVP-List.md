@@ -21,17 +21,17 @@ Relax, a Slack clone, is a communication app. In addition to basic features like
 * Logged in users can create messages in channels they made or joined
 * Logged in users can view previous messages in channels they made or joined
 
-## 5. Direct Messages (04/13/2021, 1 day)
+## 5. Direct Messages (04/12/2021, 1 day)
 * Logged in users can send messages to another person via a private channel
 * Access to the private channel is limited to the participants
 
-## 5. Replies (04/15/2021, 2 days)
+## 5. Replies (04/14/2021, 2 days)
 * Logged in users can post replies to messages
 * Replies are displayed in a separate component
 * Replies link together
 * Logged in users can make new workspaces
 
-## 6. Search Users (04/16/2021, 1 day)
+## 6. Search Users (04/15/2021, 1 day)
 * Users can search for channels, other members, or private messages
 
 ## 7. BONUS: Workspaces
