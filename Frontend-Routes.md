@@ -8,20 +8,20 @@ Frontend routes go here!
   * `SessionForm`
 * `/landing`
   * `NewWorkspace`
-* /client/
-  * SearchNav
-  * ChannelsContainer
-    * ChannelIndex
-    * ChannelIndexItem
-  * DirectMessagesContainer
-    * DirectMessageIndex
-    * DirectMessageIndexItem
-* /client/:channelId
-  * Profile
-  * MessagesContainer
-    * Messages
-    * MessagesForm
-* /client/:channelId/replies
-  * RepliesHeader
-  * Replies
-  * RepliesForm
+* `/client/`
+  * `SearchNav`
+  * `ChannelsContainer`
+    * `ChannelIndex`
+    * `ChannelIndexItem`
+  * `DirectMessagesContainer`
+    * `DirectMessageIndex`
+    * `DirectMessageIndexItem`
+* `/client/:channelId`
+  * `Profile`
+  * `MessagesContainer`
+    * `Messages`
+    * `MessagesForm`
+* `/client/:channelId/replies`
+  * `RepliesHeader`
+  * `Replies`
+  * `RepliesForm`
