@@ -6,8 +6,8 @@ Frontend routes go here!
   * `SessionForm`
 * `/createnew`
   * `SessionForm`
-* `/landing`
-  * `NewWorkspace`
+* `/landing` (bonus)
+  * `NewWorkspace` (bonus)
 * `/client/`
   * `SearchNav`
   * `ChannelsContainer`
@@ -22,6 +22,7 @@ Frontend routes go here!
     * `Messages`
     * `MessagesForm`
 * `/client/:channelId/replies`
+  * `RepliesContainer`
   * `RepliesHeader`
   * `Replies`
   * `RepliesForm`
