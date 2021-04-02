@@ -16,7 +16,7 @@
 * `GET api/channels/:id` - get one channel
 * `POST api/channels/` - create a channel
 * `PATCH api/channels/:id` - edit a channel
-`DELETE api/channels/:id` - delete a channel
+* `DELETE api/channels/:id` - delete a channel
 ## `replies`
 * `GET api/replies` - get all replies
 * `POST api/replies` - create a reply
