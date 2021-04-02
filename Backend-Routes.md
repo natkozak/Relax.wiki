@@ -18,7 +18,7 @@
 * `PATCH api/channels/:id` - edit a channel
 `DELETE api/channels/:id` - delete a channel
 ## `replies`
-* `GET api/replys` - get all replies
-* `POST api/replys` - create a reply
-* `PATCH api/replys/:id` - edit a reply
-* `DELETE api/replys/:id` - delete a reply
+* `GET api/replies` - get all replies
+* `POST api/replies` - create a reply
+* `PATCH api/replies/:id` - edit a reply
+* `DELETE api/replies/:id` - delete a reply
