@@ -8,6 +8,7 @@
 * `DELETE /api/session` - log out
 ## `messages`
 * `GET api/messages` - get all messages
+* `GET api/messages/:id` - get one message
 * `POST api/messages` - create a message
 * `PATCH api/messages/:id` - edit a message
 * `DELETE api/messages/:id` - delete a message
