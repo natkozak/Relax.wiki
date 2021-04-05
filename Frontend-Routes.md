@@ -3,9 +3,9 @@ Frontend routes go here!
 * `/`
   * `Splash`
 * `/signin`
-  * `SessionForm`
+  * `Signin`
 * `/createnew`
-  * `SessionForm`
+  * `Signup`
 * `/landing` (bonus)
   * `NewWorkspace` (bonus)
 * `/client/`
