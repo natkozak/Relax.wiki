@@ -9,7 +9,7 @@ Frontend routes go here!
 * `/landing` (bonus)
   * `NewWorkspace` (bonus)
 * `/client/`
-  * `SearchNav`
+  * `SearchBar`
   * `ChannelsContainer`
     * `ChannelIndex`
     * `ChannelIndexItem`
