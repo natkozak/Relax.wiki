@@ -36,7 +36,6 @@ This project uses **postgresql** on the back-end.
 | `channel_id`  | integer   | foreign key (not null, indexed) |
 | `created_at`  | datetime  | not null                        |
 | `updated_at`  | datetime  | not null                        |
-| `updated_at`  | datetime  | not null                        |
 
 * index on `author_id`
 * `author_id` references `users`
