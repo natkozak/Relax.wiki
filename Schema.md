@@ -31,7 +31,7 @@ This project uses **postgresql** on the back-end.
 | column name   | data type | details                         |
 |---------------|-----------|---------------------------------|
 | `id`          | integer   | not null, primary key           |
-| `content`     | string    |                                 |
+| `content`     | string    | not null                        |
 | `author_id`   | integer   | foreign key (not null, indexed) |
 | `channel_id`  | integer   | foreign key (not null, indexed) |
 | `created_at`  | datetime  | not null                        |
