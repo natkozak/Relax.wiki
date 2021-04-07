@@ -37,6 +37,7 @@ This project uses **postgresql** on the back-end.
 | `created_at`  | datetime  | not null                        |
 | `updated_at`  | datetime  | not null                        |
 
+* index on `content`
 * index on `author_id`
 * `author_id` references `users`
 * index on `channel_id`
