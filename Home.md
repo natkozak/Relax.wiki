@@ -1,6 +1,6 @@
 Welcome to the Relax wiki! 
 
-Check out the [**live demo**](https://github.com/natkozak/Relax/wiki/Home/).
+Check out the [**live demo**](https://relax-slack.herokuapp.com/#/).
 
 ## Design Documents
 * [MVP List](https://github.com/natkozak/Relax/wiki/MVP-List)
